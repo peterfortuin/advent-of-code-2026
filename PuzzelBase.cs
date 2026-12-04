@@ -2,7 +2,7 @@ using System.Collections.ObjectModel;
 
 namespace advent_of_code_2026;
 
-abstract class PuzzleBase
+public abstract class PuzzleBase
 {
     public abstract List<string> GetExampleInputOfPuzzle1();
 
